@@ -1,4 +1,4 @@
-# Hi, I’m Seth (Marcin Ch)
+# Hi, I’m Marcin Ch (Seth)
 
 Full-stack engineer and solutions architect at [Animus Systems](https://www.animusystems.com). I build self-hosted tools and full-stack products with TypeScript, PostgreSQL, Vue, and Rust.
 
