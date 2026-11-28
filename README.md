@@ -11,6 +11,6 @@ Full-stack engineer and solutions architect at [Animus Systems](https://www.anim
 
 ## Coding activity
 
-![All-time coding language shares among recognized-language changes](assets/activity.svg)
+![All-time coding language shares among recognized-language changes](activity.svg)
 
 These shares are based on added and deleted lines in recognized-language files, not time spent. Those files account for about **22%** of all measured changes in the selected default-branch histories.
